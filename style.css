@@ -1,0 +1,349 @@
+
+/* ==========================================
+   01. CONFIGURAÇÕES DO HEADER
+   Cores e dimensões principais
+========================================== */
+
+:root {
+    --color-black: #080A10;
+    --color-blue: #153BAA;
+    --color-gold: #D6AD42;
+    --color-white: #FFFFFF;
+    --color-gray: #A7AAB3;
+}
+
+
+/* ==========================================
+   02. HEADER PRINCIPAL
+   Cabeçalho fixo no topo da página
+========================================== */
+
+.header {
+    width: 100%;
+    height: 88px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+
+    background: rgba(8, 10, 16, 0.96);
+
+    border-bottom: 1px solid rgba(214, 173, 66, 0.20);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    transition: background 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+
+/* ==========================================
+   03. CONTAINER DO HEADER
+   Organização dos elementos
+========================================== */
+
+.header-container {
+    width: min(1200px, 92%);
+
+    height: 100%;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+}
+
+
+/* ==========================================
+   04. LOGOTIPO
+   Nome e identificação da autoescola
+========================================== */
+
+.header-logo {
+    display: flex;
+    flex-direction: column;
+
+    text-decoration: none;
+    line-height: 1;
+}
+
+.logo-name {
+    color: var(--color-white);
+
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.logo-subtitle {
+    color: var(--color-gold);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+    margin-top: 6px;
+}
+
+
+/* ==========================================
+   05. MENU DE NAVEGAÇÃO
+   Links da versão desktop
+========================================== */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-link {
+    position: relative;
+
+    color: var(--color-gray);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+/* Linha dourada abaixo dos links */
+
+.nav-link::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--color-gold);
+
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--color-white);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+
+/* ==========================================
+   06. BOTÃO DE CONTATO
+   Chamada para ação do Header
+========================================== */
+
+.header-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 19px;
+
+    background: var(--color-gold);
+
+    color: var(--color-black);
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: background 0.3s ease,
+                transform 0.3s ease;
+}
+
+.header-button i {
+    font-size: 17px;
+}
+
+.header-button:hover {
+    background: #E9C76D;
+    transform: translateY(-2px);
+}
+
+
+/* ==========================================
+   07. BOTÃO MENU MOBILE
+   Ícone hambúrguer
+========================================== */
+
+.menu-toggle {
+    display: none;
+
+    width: 42px;
+    height: 42px;
+
+    padding: 9px;
+
+    background: transparent;
+    border: 1px solid rgba(214, 173, 66, 0.35);
+
+    border-radius: 5px;
+
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+
+    width: 21px;
+    height: 2px;
+
+    margin: 5px auto;
+
+    background: var(--color-white);
+
+    transition: transform 0.3s ease,
+                opacity 0.3s ease;
+}
+
+
+/* Animação do botão ao abrir o menu */
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+
+/* ==========================================
+   08. RESPONSIVIDADE
+   Adaptação para tablets e celulares
+========================================== */
+
+@media (max-width: 900px) {
+
+    .header {
+        height: 76px;
+    }
+
+    .nav-menu {
+        gap: 20px;
+    }
+
+    .header-button {
+        padding: 11px 14px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .header-container {
+        width: 90%;
+    }
+
+    /* Esconde o botão de contato desktop */
+
+    .header-button {
+        display: none;
+    }
+
+    /* Exibe o botão hambúrguer */
+
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Menu mobile */
+
+    .nav-menu {
+        position: absolute;
+
+        top: 76px;
+        left: 0;
+
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+
+        padding: 10px 20px 20px;
+
+        background: var(--color-black);
+
+        border: 1px solid rgba(214, 173, 66, 0.20);
+        border-top: none;
+
+        opacity: 0;
+        visibility: hidden;
+
+        transform: translateY(-10px);
+
+        transition: opacity 0.3s ease,
+                    visibility 0.3s ease,
+                    transform 0.3s ease;
+    }
+
+    /* Menu aberto */
+
+    .nav-menu.active {
+        opacity: 1;
+        visibility: visible;
+
+        transform: translateY(0);
+    }
+
+    .nav-link {
+        display: block;
+
+        padding: 15px 0;
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+
+        font-size: 14px;
+    }
+
+    .nav-link::after {
+        display: none;
+    }
+
+    .nav-link.active {
+        color: var(--color-gold);
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .logo-name {
+        font-size: 23px;
+    }
+
+    .logo-subtitle {
+        font-size: 9px;
+    }
+
+}
