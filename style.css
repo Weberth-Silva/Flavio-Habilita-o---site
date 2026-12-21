@@ -1206,3 +1206,419 @@ body {
 }
 
 
+/* ==========================================
+   28. SERVICES SECTION
+   Seção de serviços e categorias
+========================================== */
+
+.services {
+    position: relative;
+
+    width: 100%;
+
+    padding: 110px 0;
+
+    background: #080B13;
+
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   29. CONTAINER DOS SERVIÇOS
+========================================== */
+
+.services-container {
+    width: min(1200px, 90%);
+
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   30. CABEÇALHO DA SEÇÃO
+   Título e descrição
+========================================== */
+
+.services-header {
+    max-width: 700px;
+
+    margin: 0 auto 60px;
+
+    text-align: center;
+}
+
+
+/* IDENTIFICAÇÃO */
+
+.services-tag {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: var(--color-gold);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    margin-bottom: 22px;
+}
+
+.services-tag span {
+    width: 28px;
+    height: 2px;
+
+    background: var(--color-gold);
+}
+
+
+/* TÍTULO */
+
+.services-title {
+    color: var(--color-white);
+
+    font-size: clamp(34px, 4vw, 48px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: -1px;
+
+    margin-bottom: 20px;
+}
+
+.services-title span {
+    color: var(--color-gold);
+}
+
+
+/* DESCRIÇÃO */
+
+.services-description {
+    color: #AEB7C7;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    max-width: 590px;
+
+    margin: 0 auto;
+}
+
+
+/* ==========================================
+   31. GRID DE SERVIÇOS
+   Organização dos cards
+========================================== */
+
+.services-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 28px;
+}
+
+
+/* ==========================================
+   32. CARD DE SERVIÇO
+   Estrutura e acabamento visual
+========================================== */
+
+.service-card {
+    min-width: 0;
+
+    background: #111722;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 7px;
+
+    overflow: hidden;
+
+    transition: transform 0.35s ease,
+                border-color 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(214, 173, 66, 0.65);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==========================================
+   33. IMAGEM DOS CARDS
+========================================== */
+
+.service-image {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+}
+
+.service-image::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        0deg,
+        rgba(5, 7, 14, 0.75),
+        transparent 65%
+    );
+}
+
+.service-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.06);
+}
+
+
+/* ETIQUETA DA CATEGORIA */
+
+.service-category {
+    position: absolute;
+
+    bottom: 17px;
+    left: 20px;
+
+    z-index: 1;
+
+    color: var(--color-gold);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+/* ==========================================
+   34. CONTEÚDO DOS CARDS
+========================================== */
+
+.service-content {
+    padding: 25px;
+}
+
+.service-content h3 {
+    color: var(--color-white);
+
+    font-size: 22px;
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.service-content p {
+    color: #AEB7C7;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    min-height: 50px;
+
+    margin-bottom: 22px;
+}
+
+
+/* LINK DO CARD */
+
+.service-link {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: var(--color-gold);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: gap 0.3s ease,
+                color 0.3s ease;
+}
+
+.service-link:hover {
+    gap: 16px;
+
+    color: #F0CC70;
+}
+
+
+/* ==========================================
+   35. CHAMADA FINAL
+   Contato ao final da seção
+========================================== */
+
+.services-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 55px;
+
+    padding: 25px;
+
+    background: #111722;
+
+    border: 1px solid rgba(214, 173, 66, 0.18);
+
+    border-radius: 6px;
+}
+
+.services-cta p {
+    color: #D5D9E1;
+
+    font-size: 14px;
+}
+
+.services-cta a {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color: var(--color-gold);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   36. RESPONSIVIDADE TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .services {
+        padding: 90px 0;
+    }
+
+    .services-grid {
+        gap: 20px;
+    }
+
+    .service-content {
+        padding: 20px;
+    }
+
+}
+
+
+/* ==========================================
+   37. RESPONSIVIDADE MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .services {
+        padding: 80px 0;
+    }
+
+    .services-container {
+        width: 88%;
+    }
+
+    .services-header {
+        margin-bottom: 40px;
+    }
+
+    .services-title {
+        font-size: clamp(32px, 8vw, 40px);
+    }
+
+    .services-description {
+        font-size: 14px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+
+        gap: 24px;
+    }
+
+    .service-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .service-content {
+        padding: 22px;
+    }
+
+    .service-content h3 {
+        font-size: 20px;
+    }
+
+    .service-content p {
+        min-height: 0;
+    }
+
+    .services-cta {
+        flex-direction: column;
+
+        text-align: center;
+
+        margin-top: 40px;
+
+        padding: 22px;
+    }
+
+}
+
+
+/* ==========================================
+   38. TELAS PEQUENAS
+========================================== */
+
+@media (max-width: 380px) {
+
+    .services-title {
+        font-size: 30px;
+    }
+
+    .service-content {
+        padding: 18px;
+    }
+
+    .service-content h3 {
+        font-size: 18px;
+    }
+
+}
+
+
