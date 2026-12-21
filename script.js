@@ -64,3 +64,17 @@ document.addEventListener("keydown", (event) => {
     }
 
 });
+
+
+// ==========================================
+// 02. ANO AUTOMÁTICO DO FOOTER
+// Atualiza o ano dos direitos autorais
+// ==========================================
+
+const currentYear = document.getElementById("current-year");
+
+if (currentYear) {
+
+    currentYear.textContent = new Date().getFullYear();
+
+}

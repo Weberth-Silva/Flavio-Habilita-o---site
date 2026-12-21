@@ -1622,3 +1622,399 @@ body {
 }
 
 
+/* ==========================================
+   39. CONTACT CTA
+   Chamada final para contato
+========================================== */
+
+.contact-cta {
+    position: relative;
+
+    width: 100%;
+
+    padding: 100px 0;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(21, 59, 170, 0.20),
+            transparent 70%
+        ),
+        #0B101B;
+
+    border-top: 1px solid rgba(214, 173, 66, 0.12);
+    border-bottom: 1px solid rgba(214, 173, 66, 0.12);
+
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   40. CONTAINER DA CHAMADA FINAL
+========================================== */
+
+.contact-cta-container {
+    width: min(850px, 90%);
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* IDENTIFICAÇÃO */
+
+.contact-cta-tag {
+    color: var(--color-gold);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 22px;
+}
+
+
+/* TÍTULO */
+
+.contact-cta-title {
+    color: var(--color-white);
+
+    font-size: clamp(35px, 5vw, 54px);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: -1.5px;
+
+    margin-bottom: 20px;
+}
+
+.contact-cta-title span {
+    color: var(--color-gold);
+}
+
+
+/* DESCRIÇÃO */
+
+.contact-cta-description {
+    max-width: 570px;
+
+    color: #B8BFCC;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    margin-bottom: 32px;
+}
+
+
+/* ==========================================
+   41. BOTÃO DE CONTATO
+========================================== */
+
+.contact-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 13px;
+
+    min-height: 56px;
+
+    padding: 0 27px;
+
+    background: var(--color-gold);
+
+    color: #111111;
+
+    border: 1px solid var(--color-gold);
+
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition: background 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.contact-cta-button i {
+    font-size: 18px;
+}
+
+.contact-cta-button:hover {
+    background: #E9C76D;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 25px rgba(214, 173, 66, 0.18);
+}
+
+
+/* ==========================================
+   42. FOOTER
+   Rodapé principal do site
+========================================== */
+
+.footer {
+    width: 100%;
+
+    background: #07090F;
+
+    padding-top: 65px;
+}
+
+
+/* ==========================================
+   43. CONTAINER DO FOOTER
+   Organização das informações
+========================================== */
+
+.footer-container {
+    width: min(1200px, 90%);
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr 1fr;
+
+    gap: 60px;
+
+    padding-bottom: 55px;
+}
+
+
+/* ==========================================
+   44. IDENTIDADE DO FOOTER
+========================================== */
+
+.footer-logo {
+    display: inline-flex;
+    flex-direction: column;
+
+    text-decoration: none;
+
+    line-height: 1;
+}
+
+.footer-logo-name {
+    color: var(--color-white);
+
+    font-size: 27px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.footer-logo-subtitle {
+    color: var(--color-gold);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+    margin-top: 6px;
+}
+
+.footer-brand p {
+    max-width: 270px;
+
+    color: #9299A8;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    margin-top: 20px;
+}
+
+
+/* ==========================================
+   45. NAVEGAÇÃO E CONTATO DO FOOTER
+========================================== */
+
+.footer-navigation,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 16px;
+}
+
+.footer-navigation h3,
+.footer-contact h3 {
+    color: var(--color-white);
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-bottom: 5px;
+}
+
+.footer-navigation a,
+.footer-contact a,
+.footer-contact span {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #AEB7C7;
+
+    font-size: 13px;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.footer-navigation a:hover,
+.footer-contact a:hover {
+    color: var(--color-gold);
+}
+
+.footer-contact i {
+    color: var(--color-gold);
+
+    font-size: 15px;
+}
+
+
+/* ==========================================
+   46. COPYRIGHT
+   Informações de direitos autorais
+========================================== */
+
+.footer-bottom {
+    width: 100%;
+
+    padding: 22px 5%;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #858B99;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   47. RESPONSIVIDADE TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        gap: 35px;
+    }
+
+}
+
+
+/* ==========================================
+   48. RESPONSIVIDADE MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .contact-cta {
+        padding: 80px 0;
+    }
+
+    .contact-cta-container {
+        width: 88%;
+    }
+
+    .contact-cta-title {
+        font-size: clamp(32px, 8vw, 42px);
+    }
+
+    .contact-cta-description {
+        font-size: 14px;
+    }
+
+    .contact-cta-button {
+        width: 100%;
+
+        box-sizing: border-box;
+
+        min-height: 54px;
+    }
+
+
+    /* FOOTER MOBILE */
+
+    .footer {
+        padding-top: 50px;
+    }
+
+    .footer-container {
+        width: 88%;
+
+        grid-template-columns: 1fr;
+
+        gap: 38px;
+
+        padding-bottom: 40px;
+    }
+
+    .footer-brand p {
+        max-width: 100%;
+    }
+
+    .footer-navigation,
+    .footer-contact {
+        gap: 14px;
+    }
+
+    .footer-bottom {
+        padding: 20px 6%;
+    }
+
+}
+
+
+/* ==========================================
+   49. TELAS PEQUENAS
+========================================== */
+
+@media (max-width: 380px) {
+
+    .contact-cta-title {
+        font-size: 30px;
+    }
+
+    .contact-cta-tag {
+        font-size: 10px;
+
+        letter-spacing: 2px;
+    }
+
+    .footer-logo-name {
+        font-size: 24px;
+    }
+
+}
+
+
